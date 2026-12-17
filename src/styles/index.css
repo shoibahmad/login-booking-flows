@@ -1,0 +1,82 @@
+@import './fonts.css';
+@import 'tailwindcss';
+@import './tokens.css';
+
+@layer base {
+  html {
+    color: var(--color-body);
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button:not(:disabled),
+  [role='option']:not([aria-disabled='true']),
+  label:has(input:not(:disabled)) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  input:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after,
+    ::backdrop {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+/* Zoom slider in the crop pop-up */
+.slider {
+  appearance: none;
+  height: 18px;
+  background: linear-gradient(var(--color-line), var(--color-line)) center / 100% 4px no-repeat;
+
+  &::-webkit-slider-thumb {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #d9d9d9;
+    cursor: grab;
+  }
+
+  &::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border: 0;
+    border-radius: 50%;
+    background: #d9d9d9;
+    cursor: grab;
+  }
+}

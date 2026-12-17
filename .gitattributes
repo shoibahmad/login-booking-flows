@@ -1,0 +1,2 @@
+# Same line endings on Windows, Mac and Linux, so the formatting check gives the same answer
+* text=auto eol=lf
