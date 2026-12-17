@@ -2,7 +2,7 @@
 
 A frontend build of the two flows in the Figma file: signing in or up, and managing 1:1 call bookings. All 45 screens are covered, including every error, dialog, menu and message.
 
-**Live demo:** _add the link here_
+**Live demo:** <https://login-booking-flows.vercel.app>
 
 ## Try it
 
